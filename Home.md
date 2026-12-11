@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/iee-ihu-gr-coursem102/Time-machine/wiki/images/home/banner.jpg" alt="Χρονομηχανή" width="100%">
+  <img src="images/home/banner.jpg" alt="Χρονομηχανή" width="100%">
 </p>
 
 Η Χρονομηχανή είναι ένα web παιχνίδι. Εμφανίζει πραγματικές ιστορικές φωτογραφίες από τη συλλογή της [Europeana](https://www.europeana.eu/), και οι παίκτες μαντεύουν τη χρονιά που τραβήχτηκε η καθεμία, από το 1850 έως το 1999. Παίζεται solo ή εναντίον άλλων παικτών, που μπαίνουν στο ίδιο παιχνίδι με έναν κωδικό.
@@ -8,14 +8,16 @@
 
 ## Οθόνες
 
+## Οθόνες
+
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/iee-ihu-gr-coursem102/Time-machine/wiki/Mockups#5-γύρος"><img src="https://github.com/iee-ihu-gr-coursem102/Time-machine/wiki/images/home/thumb-05-gyros.png" alt="Γύρος"></a><br><b>Γύρος</b><br>Η φωτογραφία, το χρονόμετρο, το slider χρονιάς με τα κουμπιά ±1 / ±10 και η μεγέθυνση.</td>
-<td width="50%" valign="top"><a href="https://github.com/iee-ihu-gr-coursem102/Time-machine/wiki/Mockups#6-αποκάλυψη"><img src="https://github.com/iee-ihu-gr-coursem102/Time-machine/wiki/images/home/thumb-06-apokalypsi.png" alt="Αποκάλυψη"></a><br><b>Αποκάλυψη</b><br>Η σωστή χρονιά, οι πόντοι του γύρου και τα αποτελέσματα όλων των παικτών.</td>
+<td width="50%" valign="top"><a href="Mockups#5-γύρος"><img src="images/home/thumb-05-gyros.png" alt="Γύρος"></a><br><b>Γύρος</b><br>Η φωτογραφία, το χρονόμετρο, το slider χρονιάς με τα κουμπιά ±1 / ±10 και η μεγέθυνση.</td>
+<td width="50%" valign="top"><a href="Mockups#6-αποκάλυψη"><img src="images/home/thumb-06-apokalypsi.png" alt="Αποκάλυψη"></a><br><b>Αποκάλυψη</b><br>Η σωστή χρονιά, οι πόντοι του γύρου και τα αποτελέσματα όλων των παικτών.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/iee-ihu-gr-coursem102/Time-machine/wiki/Mockups#10-επεξεργασία-πακέτου"><img src="https://github.com/iee-ihu-gr-coursem102/Time-machine/wiki/images/home/thumb-11-epexergasia-paketou.png" alt="Επεξεργασία πακέτου"></a><br><b>Επεξεργασία πακέτου</b><br>Αναζήτηση στην Europeana ανά λέξη, χώρα, δεκαετία και θέμα, και προσθήκη φωτογραφιών στο πακέτο.</td>
-<td width="50%" valign="top"><a href="https://github.com/iee-ihu-gr-coursem102/Time-machine/wiki/Mockups#12-στατιστικά"><img src="https://github.com/iee-ihu-gr-coursem102/Time-machine/wiki/images/home/thumb-13-statistika.png" alt="Στατιστικά"></a><br><b>Στατιστικά</b><br>Μέσο σφάλμα και πόντοι ανά δεκαετία, και η δεκαετία όπου ο παίκτης «πέφτει έξω».</td>
+<td width="50%" valign="top"><a href="Mockups#10-επεξεργασία-πακέτου"><img src="images/home/thumb-11-epexergasia-paketou.png" alt="Επεξεργασία πακέτου"></a><br><b>Επεξεργασία πακέτου</b><br>Αναζήτηση στην Europeana ανά λέξη, χώρα, δεκαετία και θέμα, και προσθήκη φωτογραφιών στο πακέτο.</td>
+<td width="50%" valign="top"><a href="Mockups#12-στατιστικά"><img src="images/home/thumb-13-statistika.png" alt="Στατιστικά"></a><br><b>Στατιστικά</b><br>Μέσο σφάλμα και πόντοι ανά δεκαετία, και η δεκαετία όπου ο παίκτης «πέφτει έξω».</td>
 </tr>
 </table>
 
