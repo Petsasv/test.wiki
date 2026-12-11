@@ -8,8 +8,6 @@
 
 ## Οθόνες
 
-## Οθόνες
-
 <table>
 <tr>
 <td width="50%" valign="top"><a href="Mockups#5-γύρος"><img src="images/home/thumb-05-gyros.png" alt="Γύρος"></a><br><b>Γύρος</b><br>Η φωτογραφία, το χρονόμετρο, το slider χρονιάς με τα κουμπιά ±1 / ±10 και η μεγέθυνση.</td>
